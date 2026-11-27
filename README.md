@@ -1,3 +1,15 @@
+# My OSSU Data Science Progress
+
+Working through the [OSSU Data Science curriculum](...) alongside my MS in Business Analytics at Cal State San Marcos.
+
+**Started:** November 2026
+**Currently on:** 
+**Goal:** ...
+
+---
+
+<div align="center" style="text-align: center">
+<img src="http://i.imgur.com/kYYCXtC.png" ...
 <div align="center" style="text-align: center">
 <img src="http://i.imgur.com/kYYCXtC.png" alt="Open Source Society logo"/>
 <h3>Open Source Society University</h3>
